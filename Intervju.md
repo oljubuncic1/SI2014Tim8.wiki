@@ -1,8 +1,14 @@
 Datum održavanja intervjua: 18.3.2015.
+
 Vrijeme održavanja intervjua: 18:00
+
 Trajanje intervjua: 20 minuta
+
 Ispitivač: Tim 8
+
 Ispitanik: Dean Čupović
+
+
 
 
 1.	Dobro veče. Zahvaljujemo Vam se što ste izdvojili Vaše dragocjeno vrijeme. Počnimo sa prvim pitanjem. Kako biste ukratko opisali namjenu sistema, da li želite sistem koristiti u komercijalne svrhe ili je namjena sistema zabava?
