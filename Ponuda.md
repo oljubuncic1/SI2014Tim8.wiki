@@ -17,7 +17,9 @@ Dakle, podaci unutar sistema će biti ažurni, zaštićeni od neovlaštenog kori
 Pri tome, predlažemo rješenje koje je u skladu sa postojećim zakonskim regulativama iz ove oblasti. Pozivamo se na ”Zakon o zaštiti ličnih podataka” objavljen u ”Službenom glasniku BiH”,br.32/01.
  
 Od funkcionalnosti, naš sistem nudi sljedeće funkcionalnosti:
+
 1. Modul za prijavu na sistem
+
 2. Administrativni dio
   1. Modul za upravljanje anketama
     1. Kreiranje nove ankete
@@ -40,6 +42,7 @@ Od funkcionalnosti, naš sistem nudi sljedeće funkcionalnosti:
     1. Dodavanje novog administratora
     2. Pregled administratora
     3. Brisanje administratora
+
 3. Klijentski dio
   1. Modul za unos licnih podataka
   2. Modul za popunjavanje ankete
