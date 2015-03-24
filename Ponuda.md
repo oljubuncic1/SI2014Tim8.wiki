@@ -2,17 +2,17 @@
 
 Poštovani,
 
-    Zbog specifičnosti posla kojim se bavite i usluga koje želite pružiti vašim klijentima, potreban vam je softver kojim ćete moći dobijati pouzdane informacije o prilikama na tržištu.
+Zbog specifičnosti posla kojim se bavite i usluga koje želite pružiti vašim klijentima, potreban vam je softver kojim ćete moći dobijati pouzdane informacije o prilikama na tržištu.
 Tu mi stupamo na scenu. Mislimo da je KvizCorp pravi izbor za Vas. Nudimo vam softversko rješenje koje će vam omogućiti lako prikupljanje informacija od klijenata i na taj način omogućiti planiranje taktičkih i strateških ciljeva, što ce u krajnjoj liniji dovesti do povećanja profita.
 
-    Svrha sistema će biti olakšan rad i jednostavan pregled statističkih podataka uz minimum aktivnosti. Također će i klijentima biti omogućeno jednostavno korištenje našeg softvera, što će motivirati iste da daju što iskrenije odgovore i na taj način poboljšati vaš odnos sa klijentom, jer će povećati razinu povjerenja klijenta u vašu kompaniju.
+Svrha sistema će biti olakšan rad i jednostavan pregled statističkih podataka uz minimum aktivnosti. Također će i klijentima biti omogućeno jednostavno korištenje našeg softvera, što će motivirati iste da daju što iskrenije odgovore i na taj način poboljšati vaš odnos sa klijentom, jer će povećati razinu povjerenja klijenta u vašu kompaniju.
 
 Sumarno, sistem će posjedovati sljedeće karakteristike :  
 * jednostavnost korištenja
 * predvidljivost i skalabilnost sistema, odnosno mogućnost rasta i pouzdanog proširivanja u slučaju promjena uzrokovanih situacijom na tržištu
 * sigurnost podataka, kako klijentovih podataka tako i internih podataka važnih kompaniji
 
-    Zahvaljujući standardima koje poštujemo prilikom projektovanja sistema, kao i standarda kvaliteta finalnog proizvoda, možemo Vam garanatirati ispravnost i pouzdanost informacionog sistema.
+Zahvaljujući standardima koje poštujemo prilikom projektovanja sistema, kao i standarda kvaliteta finalnog proizvoda, možemo Vam garanatirati ispravnost i pouzdanost informacionog sistema.
 Dakle, podaci unutar sistema će biti ažurni, zaštićeni od neovlaštenog korištenja i smješteni su u bazi podataka.
 Pri tome, predlažemo rješenje koje je u skladu sa postojećim zakonskim regulativama iz ove oblasti. Pozivamo se na ”Zakon o zaštiti ličnih podataka” objavljen u ”Službenom glasniku BiH”,br.32/01.
  
@@ -60,15 +60,18 @@ Neposredne prednosti koje će doći do izražaja nakon dužeg vremena korištenj
  
 Zbog čega KvizCorp treba biti vaš odabir?
 
-    KvizCorp je kompanija za izradu informacionih sistema sa stručnim i visoko motivisaim timom programera koja će vaš softver raditi korištenjem najnovijih alata. Naša kompanija prati svjetske standarde za izradu softvera kako bi vaš softver bio moderan u svakom pogledu. Poseban akcenat stavljamo na user-friendly osobinu našeg softvera kako bi korištenje istog bilo prirodno i lahko. Konstantna edukacija svih uposlenih ima za cilj pružanje Vama najnovije načine rješavanja vaših poslovnih problema.
+KvizCorp je kompanija za izradu informacionih sistema sa stručnim i visoko motivisaim timom programera koja će vaš softver raditi korištenjem najnovijih alata. Naša kompanija prati svjetske standarde za izradu softvera kako bi vaš softver bio moderan u svakom pogledu. Poseban akcenat stavljamo na user-friendly osobinu našeg softvera kako bi korištenje istog bilo prirodno i lahko. Konstantna edukacija svih uposlenih ima za cilj pružanje Vama najnovije načine rješavanja vaših poslovnih problema.
 
-    Tim koji će raditi na Vašem projektu će imati široko znanje u IT sektoru, kao i iskustvo u izradi softvera za razne potrebe, te time garantujemo da softver koji ćete dobiti po završetku onakav kakav ste željeli, ako ne i bolji. Vaš projekat će biti rađen prema najstrožijim mjerama sigurnosti, koje obezbjeđuju sigurnost vaših podataka u svim mogućim situacijama. Putem našeg softvera, vašu konkurenciju ćete ostaviti bez teksta.
+Tim koji će raditi na Vašem projektu će imati široko znanje u IT sektoru, kao i iskustvo u izradi softvera za razne potrebe, te time garantujemo da softver koji ćete dobiti po završetku onakav kakav ste željeli, ako ne i bolji. Vaš projekat će biti rađen prema najstrožijim mjerama sigurnosti, koje obezbjeđuju sigurnost vaših podataka u svim mogućim situacijama. Putem našeg softvera, vašu konkurenciju ćete ostaviti bez teksta.
 
-    KvizCorp garantuje ugradnju Informacionog Sistema u vašu kompaniju, obučavanje vaših uposlenika, kao i podršku 24/7 u slučaju eventualnih problema sa korištenjem softvera. Sa našim timom ćete olakšati i automatizovati vaše poslovanje, olakšati klijentima rad sa vašim proizvodima, kao i povećati vaš profit. Ako želite dobar softver, budite sigurni da je KvizCorp pravi izbor za Vas.
+KvizCorp garantuje ugradnju Informacionog Sistema u vašu kompaniju, obučavanje vaših uposlenika, kao i podršku 24/7 u slučaju eventualnih problema sa korištenjem softvera. Sa našim timom ćete olakšati i automatizovati vaše poslovanje, olakšati klijentima rad sa vašim proizvodima, kao i povećati vaš profit. Ako želite dobar softver, budite sigurni da je KvizCorp pravi izbor za Vas.
 
 Cijena softvera: 5000 KM
+
 Garancija: 2 godine 
+
 Vrijeme realizacije projekta: 3 mjeseca 
+
 Rok završetka: juni, 2015. godine
 
 Nadamo se da sve navedene stavke i priložene reference dovoljan razlog da KvizCorp bude Vaš izbor.
