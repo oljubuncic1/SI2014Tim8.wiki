@@ -19,7 +19,6 @@ Pri tome, predlažemo rješenje koje je u skladu sa postojećim zakonskim regula
 Od funkcionalnosti, naš sistem nudi sljedeće funkcionalnosti:
 
 1. Modul za prijavu na sistem
-
 2. Administrativni dio
   1. Modul za upravljanje anketama
     1. Kreiranje nove ankete
